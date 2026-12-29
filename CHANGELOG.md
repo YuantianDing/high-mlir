@@ -4,6 +4,12 @@ All notable changes to this crate are documented in this file. The format
 is based on [Keep a Changelog](https://keepachangelog.com/en/1.1.0/), and
 the crate follows [Semantic Versioning](https://semver.org/).
 
+## [0.2.0] - Unreleased
+
+- The `tosa` dialect: every operation of MLIR 23, with result types
+  inferred as TOSA infers them, literal zero points and shapes, and the
+  `!tosa.shape` type.
+
 ## [0.1.0] - Unreleased
 
 First release.
@@ -24,9 +30,6 @@ First release.
   (kernels, launches, thread queries and synchronous memory operations);
   `func.call_indirect` and `func.constant`. The roadmap in the README lists
   what is missing.
-- The `tosa` dialect: every operation of MLIR 23, with result types
-  inferred as TOSA infers them, literal zero points and shapes, and the
-  `!tosa.shape` type.
 - Printing as textual MLIR and conversion to melior IR. The conversion is
   the default `melior` feature, the only part that needs LLVM/MLIR; without
   it the crate is pure Rust, as docs.rs builds it.

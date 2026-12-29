@@ -1,6 +1,6 @@
 [package]
 name = "high-mlir"
-version = "0.1.1"
+version = "0.2.0"
 edition = "2024"
 rust-version = "1.88"
 description = "Build MLIR as typed Rust expressions: the arith, affine, linalg, tensor, tosa, memref, scf, vector, gpu and other upstream dialects, printed as text or converted to melior"
