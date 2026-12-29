@@ -28,7 +28,7 @@
 //! - Operations: one function per operation, named after it, in [`arith`],
 //!   [`mod@memref`], [`mod@scf`] (with the [`scf!`] macro), [`mod@vector`],
 //!   [`mod@tensor`], [`math`], [`index`], [`complex`], [`ub`],
-//!   [`bufferization`], [`affine`], [`linalg`] and [`gpu`]; memref, vector,
+//!   [`bufferization`], [`affine`], [`linalg`], [`gpu`] and [`tosa`]; memref, vector,
 //!   tensor, complex and scalar values also have common ones as methods.
 //! - Types: [`types`] (including [`ComplexType`]), the constants [`I32`], [`F32`], [`INDEX`], … and the
 //!   [`memref!`], [`tensor!`] and [`vector!`] macros.
@@ -85,7 +85,7 @@ pub use convert::context;
 #[cfg(feature = "melior")]
 #[cfg_attr(docsrs, doc(cfg(feature = "melior")))]
 pub use melior;
-pub use dialect::{affine, arith, bufferization, builtin, complex, func, gpu, index, linalg, math, memref, scf, tensor, ub, vector};
+pub use dialect::{affine, arith, bufferization, builtin, complex, func, gpu, index, linalg, math, memref, scf, tensor, tosa, ub, vector};
 pub use print::OpPrinter;
 pub use lower::Error;
 pub use mixed::{IntoMixed, Mixed, MixedList};

@@ -11,6 +11,7 @@ pub mod math;
 pub mod memref;
 pub mod scf;
 pub mod tensor;
+pub mod tosa;
 pub mod ub;
 mod util;
 pub mod vector;

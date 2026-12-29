@@ -101,6 +101,7 @@ The minimum supported Rust version is 1.88.
 | `memref`        | every operation: allocation, loads and stores, views (`subview`, `reinterpret_cast`, `expand_shape`, …), globals, atomics, DMA |
 | `scf`           | `for`, `if`, `while`, `parallel` with reductions, `forall`, `index_switch`, `execute_region` |
 | `tensor`        | every operation but `parallel_insert_slice`, with methods on `Val<TensorType>` |
+| `tosa`          | every operation of MLIR 23 (elementwise, reductions, data layout, convolutions and pooling, `matmul`, `resize`, `rescale`, the block-scaled operations, `cond_if`/`while_loop`, variables and the `!tosa.shape` operations), on ranked tensors, with literal zero points and shapes |
 | `ub`            | every operation |
 | `vector`        | every operation: construction and shape, reductions and contractions, masked/gather/scatter/transfer accesses, `mask`, `print` |
 
@@ -201,6 +202,8 @@ branches (`cf`, unstructured regions) and third-party dialects (`stablehlo`,
     - [ ] `shape`
     - [ ] `sparse_tensor`: also needs tensor encodings on `TensorType`.
     - [/] `tensor`: missing `parallel_insert_slice` (see `scf`), unranked tensors and tensor encodings.
+    - [/] `tosa`: ranked tensors only (no unranked tensors, quantized element types or `!tosa.mxint8`);
+      `cond_if` and `while_loop` print in the generic form.
     - [ ] `transform`
     - [x] `ub`
     - [x] `vector`
